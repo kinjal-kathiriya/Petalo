@@ -1,5 +1,5 @@
 # Petalo — Artisanal Brand Platform & Boutique Locator : 
-(Live Demo) **petalo-ochre.vercel.app**
+**[Live Demo](https://petalo-ochre.vercel.app/)**
 
 A high-performance, dependency-free web showcase designed for **Petalo**, an artisanal gelateria founded in Paris in 2002. The platform blends an editorial luxury aesthetic with lightweight server-side rendering and interactive client-side components to present seasonal menus and boutique locations worldwide.
 
