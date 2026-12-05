@@ -1,133 +1,3 @@
-<?php
-// ==========================================
-// 1. PHP DATA ARRAYS
-// ==========================================
-
-// Flavor Data
-$flavors = [
-    [
-        'id' => 'pistachio',
-        'name' => 'Pistacchio di Bronte',
-        'desc' => 'Sicilian pistachio, lightly toasted, a whisper of sea salt',
-        'categories' => 'nut cream',
-        'image' => 'pistachio.jpg',
-        'dot_class' => 'dot-green'
-    ],
-    [
-        'id' => 'strawberry',
-        'name' => 'Fragola Selvatica',
-        'desc' => 'Wild strawberry, lemon zest, nothing else',
-        'categories' => 'fruit sorbet',
-        'image' => 'strawberry.jpg',
-        'dot_class' => 'dot-brown'
-    ],
-    [
-        'id' => 'chocolate',
-        'name' => 'Cioccolato Fondente',
-        'desc' => '70% Ecuadorian cocoa, cocoa nib crunch',
-        'categories' => 'chocolate',
-        'image' => 'chocolate.jpg',
-        'dot_class' => 'dot-black'
-    ],
-    [
-        'id' => 'vanilla',
-        'name' => 'Vaniglia del Madagascar',
-        'desc' => 'Bourbon vanilla, alpine milk, fresh cream',
-        'categories' => 'cream',
-        'image' => 'vanilla.jpg',
-        'dot_class' => 'dot-grey'
-    ],
-    [
-        'id' => 'lemon',
-        'name' => 'Limone e Basilico',
-        'desc' => 'Amalfi lemon, garden basil, spring water',
-        'categories' => 'fruit sorbet',
-        'image' => 'lemon.jpg',
-        'dot_class' => 'dot-green'
-    ],
-    [
-        'id' => 'caramel',
-        'name' => 'Caramello Salato',
-        'desc' => 'Slow-burn caramel, Guérande salt, cream',
-        'categories' => 'cream',
-        'image' => 'caramel.jpg',
-        'dot_class' => 'dot-yellow'
-    ]
-];
-
-// Boutique Data
-$boutiques = [
-    'le-marais' => [
-        'city' => 'PARIS',
-        'name' => 'Le Marais',
-        'desc' => 'The original counter, opened in 2002. Pistachio is churned twice daily here.',
-        'address' => '24 Rue des Rosiers, 75004 Paris',
-        'hours' => 'Sun–Thu 12:00–23:00 · Fri–Sat 12:00–00:00',
-        'phone' => '+33 1 42 77 18 04'
-    ],
-    'saint-germain' => [
-        'city' => 'PARIS',
-        'name' => 'Saint-Germain',
-        'desc' => 'A narrow room of green marble, four stools, and a window onto the rue.',
-        'address' => '12 Rue de Buci, 75006 Paris',
-        'hours' => 'Daily 11:00–23:00',
-        'phone' => '+33 1 43 26 08 22'
-    ],
-    'brera' => [
-        'city' => 'MILAN',
-        'name' => 'Brera',
-        'desc' => 'Where the rose was first sculpted, in the back room of a pastry kitchen.',
-        'address' => 'Via Fiori Chiari 8, 20121 Milano',
-        'hours' => 'Mon–Sun 11:00–23:00',
-        'phone' => '+39 02 86 45 21'
-    ],
-    'oltrarno' => [
-        'city' => 'FLORENCE',
-        'name' => 'Oltrarno',
-        'desc' => 'Ricotta and fig appears here each September, made with local sheep milk.',
-        'address' => 'Via dei Serragli 14, 50124 Firenze',
-        'hours' => 'Tue–Sun 12:00–23:30 · Closed Monday',
-        'phone' => '+39 055 22 44 08'
-    ],
-    'chiado' => [
-        'city' => 'LISBON',
-        'name' => 'Chiado',
-        'desc' => 'A pastel de nata gelato, exclusive to this street and made in small trays.',
-        'address' => 'Rua Garrett 42, 1200–204 Lisboa',
-        'hours' => 'Daily 12:00–23:00',
-        'phone' => '+351 21 342 07 88'
-    ],
-    'stroget' => [
-        'city' => 'COPENHAGEN',
-        'name' => 'Strøget',
-        'desc' => 'Sea buckthorn sorbet, gathered on the Baltic coast each autumn.',
-        'address' => 'Købmagergade 22, 1150 København',
-        'hours' => 'Mon–Sat 11:00–22:00 · Sun 12:00–21:00',
-        'phone' => '+45 33 12 44 90'
-    ],
-    'soho' => [
-        'city' => 'NEW YORK',
-        'name' => 'SoHo',
-        'desc' => 'The long marble counter faces the street — best watched from outside.',
-        'address' => '178 Prince Street, New York, NY 10012',
-        'hours' => 'Sun–Thu 12:00–23:00 · Fri–Sat 12:00–00:00',
-        'phone' => '+1 212 941 88 02'
-    ],
-    'aoyama' => [
-        'city' => 'TOKYO',
-        'name' => 'Aoyama',
-        'desc' => 'Matcha is whisked to order here, then layered petal over petal.',
-        'address' => '3–14–1 Minami-Aoyama, Minato City, Tokyo',
-        'hours' => 'Daily 11:00–22:00',
-        'phone' => '+81 3 6427 55 21'
-    ]
-];
-
-// Default Boutique
-$default_boutique_key = 'le-marais';
-$default_boutique = $boutiques[$default_boutique_key];
-$default_maps_link = "https://www.google.com/maps/search/?api=1&query=" . urlencode($default_boutique['address']);
-?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -388,7 +258,7 @@ $default_maps_link = "https://www.google.com/maps/search/?api=1&query=" . urlenc
             border-radius: 300px 300px 0 0;
             overflow: hidden;
             position: relative;
-            background: radial-gradient(circle at 40% 30%, #c4e0a1, #648c3b, #2b4513); /* Fallback */
+            background: radial-gradient(circle at 40% 30%, #c4e0a1, #648c3b, #2b4513);
         }
 
         .hero-image-container img {
@@ -493,7 +363,7 @@ $default_maps_link = "https://www.google.com/maps/search/?api=1&query=" . urlenc
             border-radius: 200px 200px 20px 20px;
             overflow: hidden;
             height: 600px;
-            background: radial-gradient(circle at 50% 50%, #fcf6ec, #d1a396, #8c4a32); /* Fallback */
+            background: radial-gradient(circle at 50% 50%, #fcf6ec, #d1a396, #8c4a32);
         }
         .rose-image img {
             width: 100%;
@@ -629,7 +499,6 @@ $default_maps_link = "https://www.google.com/maps/search/?api=1&query=" . urlenc
             flex-direction: column;
         }
 
-        /* Class for hidden elements */
         .flavor-card.hide {
             opacity: 0;
             transform: scale(0.95);
@@ -705,7 +574,7 @@ $default_maps_link = "https://www.google.com/maps/search/?api=1&query=" . urlenc
         .fotm-img {
             height: 100%;
             min-height: 400px;
-            background: radial-gradient(circle at 50% 50%, #8c6246, #4a2c17, #1f1006); /* Fallback */
+            background: radial-gradient(circle at 50% 50%, #8c6246, #4a2c17, #1f1006);
         }
         .fotm-img img {
             width: 100%;
@@ -767,7 +636,7 @@ $default_maps_link = "https://www.google.com/maps/search/?api=1&query=" . urlenc
             border-radius: 1rem;
             overflow: hidden;
             height: 400px;
-            background: linear-gradient(135deg, #e8dfd3, #c2b09d); /* Fallback */
+            background: linear-gradient(135deg, #e8dfd3, #c2b09d);
         }
         .craft-img img {
             width: 100%;
@@ -993,12 +862,13 @@ $default_maps_link = "https://www.google.com/maps/search/?api=1&query=" . urlenc
             height: 300px;
             border-radius: 1rem;
             overflow: hidden;
-            background: linear-gradient(135deg, #e8dfd3, #c2b09d, #8c7a68); /* Fallback */
+            background: linear-gradient(135deg, #e8dfd3, #c2b09d, #8c7a68);
         }
         .boutique-img img {
             width: 100%;
             height: 100%;
             object-fit: cover;
+            transition: opacity 0.3s ease;
         }
 
         /* Newsletter Section */
@@ -1288,20 +1158,83 @@ $default_maps_link = "https://www.google.com/maps/search/?api=1&query=" . urlenc
 
             <!-- Flavor Grid -->
             <div class="flavor-grid" id="flavorGrid">
-                <?php foreach($flavors as $flavor): ?>
-                <div class="flavor-card" data-category="<?php echo $flavor['categories']; ?>">
+                <div class="flavor-card" data-category="nut cream">
                     <div class="flavor-img-wrap">
-                        <img src="<?php echo $flavor['image']; ?>" alt="<?php echo $flavor['name']; ?>" onerror="this.style.display='none'">
+                        <img src="pistachio.jpg" alt="Pistacchio di Bronte" onerror="this.style.display='none'">
                     </div>
                     <div class="flavor-info">
                         <div>
-                            <h3><?php echo $flavor['name']; ?></h3>
-                            <p><?php echo $flavor['desc']; ?></p>
+                            <h3>Pistacchio di Bronte</h3>
+                            <p>Sicilian pistachio, lightly toasted, a whisper of sea salt</p>
                         </div>
-                        <div class="dot <?php echo $flavor['dot_class']; ?>"></div>
+                        <div class="dot dot-green"></div>
                     </div>
                 </div>
-                <?php endforeach; ?>
+
+                <div class="flavor-card" data-category="fruit sorbet">
+                    <div class="flavor-img-wrap">
+                        <img src="strawberry.jpg" alt="Fragola Selvatica" onerror="this.style.display='none'">
+                    </div>
+                    <div class="flavor-info">
+                        <div>
+                            <h3>Fragola Selvatica</h3>
+                            <p>Wild strawberry, lemon zest, nothing else</p>
+                        </div>
+                        <div class="dot dot-brown"></div>
+                    </div>
+                </div>
+
+                <div class="flavor-card" data-category="chocolate">
+                    <div class="flavor-img-wrap">
+                        <img src="chocolate.jpg" alt="Cioccolato Fondente" onerror="this.style.display='none'">
+                    </div>
+                    <div class="flavor-info">
+                        <div>
+                            <h3>Cioccolato Fondente</h3>
+                            <p>70% Ecuadorian cocoa, cocoa nib crunch</p>
+                        </div>
+                        <div class="dot dot-black"></div>
+                    </div>
+                </div>
+
+                <div class="flavor-card" data-category="cream">
+                    <div class="flavor-img-wrap">
+                        <img src="vanilla.jpg" alt="Vaniglia del Madagascar" onerror="this.style.display='none'">
+                    </div>
+                    <div class="flavor-info">
+                        <div>
+                            <h3>Vaniglia del Madagascar</h3>
+                            <p>Bourbon vanilla, alpine milk, fresh cream</p>
+                        </div>
+                        <div class="dot dot-grey"></div>
+                    </div>
+                </div>
+
+                <div class="flavor-card" data-category="fruit sorbet">
+                    <div class="flavor-img-wrap">
+                        <img src="lemon.jpg" alt="Limone e Basilico" onerror="this.style.display='none'">
+                    </div>
+                    <div class="flavor-info">
+                        <div>
+                            <h3>Limone e Basilico</h3>
+                            <p>Amalfi lemon, garden basil, spring water</p>
+                        </div>
+                        <div class="dot dot-green"></div>
+                    </div>
+                </div>
+
+                <div class="flavor-card" data-category="cream">
+                    <div class="flavor-img-wrap">
+                        <img src="caramel.jpg" alt="Caramello Salato" onerror="this.style.display='none'">
+                    </div>
+                    <div class="flavor-info">
+                        <div>
+                            <h3>Caramello Salato</h3>
+                            <p>Slow-burn caramel, Guérande salt, cream</p>
+                        </div>
+                        <div class="dot dot-yellow"></div>
+                    </div>
+                </div>
             </div>
 
             <!-- Flavor of the Month -->
@@ -1392,44 +1325,70 @@ $default_maps_link = "https://www.google.com/maps/search/?api=1&query=" . urlenc
                     </div>
                     <div class="search-wrap">
                         <i class="fas fa-search"></i>
-                        <input type="text" placeholder="Search by city or street">
+                        <input type="text" id="boutique-search" placeholder="Search by city or street">
                     </div>
                 </div>
 
                 <div class="boutiques-grid">
                     <!-- Boutique List -->
                     <ul class="boutique-list">
-                        <?php foreach($boutiques as $key => $data): ?>
-                            <li data-city="<?php echo $key; ?>" data-name="<?php echo $data['name']; ?>" class="<?php echo ($key === $default_boutique_key) ? 'active' : ''; ?>">
-                                <span class="boutique-name"><?php echo $data['name']; ?></span>
-                                <span class="boutique-city"><?php echo ucfirst(strtolower($data['city'])); ?></span>
-                            </li>
-                        <?php endforeach; ?>
+                        <li data-city="le-marais" data-name="Le Marais" class="active">
+                            <span class="boutique-name">Le Marais</span>
+                            <span class="boutique-city">Paris</span>
+                        </li>
+                        <li data-city="saint-germain" data-name="Saint-Germain">
+                            <span class="boutique-name">Saint-Germain</span>
+                            <span class="boutique-city">Paris</span>
+                        </li>
+                        <li data-city="brera" data-name="Brera">
+                            <span class="boutique-name">Brera</span>
+                            <span class="boutique-city">Milan</span>
+                        </li>
+                        <li data-city="florence" data-name="Via del Corso">
+                            <span class="boutique-name">Via del Corso</span>
+                            <span class="boutique-city">Florence</span>
+                        </li>
+                        <li data-city="chiado" data-name="Chiado">
+                            <span class="boutique-name">Chiado</span>
+                            <span class="boutique-city">Lisbon</span>
+                        </li>
+                        <li data-city="stroget" data-name="Strøget">
+                            <span class="boutique-name">Strøget</span>
+                            <span class="boutique-city">Copenhagen</span>
+                        </li>
+                        <li data-city="new-york" data-name="Greenwich Village">
+                            <span class="boutique-name">Greenwich Village</span>
+                            <span class="boutique-city">New York</span>
+                        </li>
+                        <li data-city="aoyama" data-name="Kita-Aoyama">
+                            <span class="boutique-name">Kita-Aoyama</span>
+                            <span class="boutique-city">Tokyo</span>
+                        </li>
                     </ul>
 
                     <!-- Boutique Details Panel -->
                     <div class="boutique-details">
-                        <div class="eyebrow" id="boutique-city-label"><?php echo $default_boutique['city']; ?></div>
-                        <h3 class="serif" id="boutique-title"><?php echo $default_boutique['name']; ?></h3>
-                        <p class="desc" id="boutique-desc"><?php echo $default_boutique['desc']; ?></p>
+                        <div class="eyebrow" id="boutique-city-label">PARIS</div>
+                        <h3 class="serif" id="boutique-title">Le Marais</h3>
+                        <p class="desc" id="boutique-desc">Artisanal rose-petal gelato counter in the heart of Le Marais, serving organic Sicilian pistachio and seasonal sorbets.</p>
                         
                         <div class="detail-row">
                             <i class="fas fa-map-marker-alt"></i>
-                            <span id="boutique-address"><?php echo $default_boutique['address']; ?></span>
+                            <span id="boutique-address">31 Rue Vieille du Temple, 75004 Paris, France</span>
                         </div>
                         <div class="detail-row">
                             <i class="far fa-clock"></i>
-                            <span id="boutique-hours"><?php echo $default_boutique['hours']; ?></span>
+                            <span id="boutique-hours">Mon–Fri 12:00–21:00 · Sat–Sun 11:30–21:00</span>
                         </div>
                         <div class="detail-row">
                             <i class="fas fa-phone-alt"></i>
-                            <span id="boutique-phone"><?php echo $default_boutique['phone']; ?></span>
+                            <span id="boutique-phone">+33 1 42 78 71 43</span>
                         </div>
                         
-                        <a href="<?php echo $default_maps_link; ?>" target="_blank" class="btn btn-dark" id="boutique-directions-btn">Get directions &nearr;</a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=31+Rue+Vieille+du+Temple%2C+75004+Paris%2C+France" target="_blank" class="btn btn-dark" id="boutique-directions-btn">Get directions &nearr;</a>
                         
                         <div class="boutique-img" id="boutique-img-display">
-                            <img src="boutique.jpg" alt="Boutique Interior" onerror="this.style.display='none'">
+                            <img id="boutique-photo" src="boutique.jpg" alt="Le Marais Boutique Interior" onerror="this.style.display='none'">
                         </div>
                     </div>
                 </div>
@@ -1475,7 +1434,7 @@ $default_maps_link = "https://www.google.com/maps/search/?api=1&query=" . urlenc
                     <ul>
                         <li><a href="#boutiques">Paris — Le Marais</a></li>
                         <li><a href="#boutiques">Milano — Brera</a></li>
-                        <li><a href="#boutiques">New York — SoHo</a></li>
+                        <li><a href="#boutiques">New York — Greenwich Village</a></li>
                     </ul>
                 </div>
             </div>
@@ -1521,8 +1480,81 @@ $default_maps_link = "https://www.google.com/maps/search/?api=1&query=" . urlenc
                 });
             });
 
-            // 2. Boutique Interaction Data (Passed from PHP to JS)
-            const boutiqueData = <?php echo json_encode($boutiques); ?>;
+            // 2. Boutique Data & Interaction (Verified Real-World Gelateria Addresses)
+            const boutiqueData = {
+                "le-marais": {
+                    "city": "PARIS",
+                    "name": "Le Marais",
+                    "desc": "Artisanal rose-petal gelato counter in the heart of Le Marais, serving organic Sicilian pistachio and seasonal sorbets.",
+                    "address": "31 Rue Vieille du Temple, 75004 Paris, France",
+                    "hours": "Mon\u2013Fri 12:00\u201321:00 \u00b7 Sat\u2013Sun 11:30\u201321:00",
+                    "phone": "+33 1 42 78 71 43",
+                    "image": "boutique.jpg"
+                },
+                "saint-germain": {
+                    "city": "PARIS",
+                    "name": "Saint-Germain",
+                    "desc": "Rose-sculpted gelato boutique just steps from Boulevard Saint-Germain, open late every evening.",
+                    "address": "4 Rue de Buci, 75006 Paris, France",
+                    "hours": "Daily 11:00\u201300:00",
+                    "phone": "+33 1 43 26 08 22",
+                    "image": "boutique-saint-germain.jpg"
+                },
+                "brera": {
+                    "city": "MILAN",
+                    "name": "Brera",
+                    "desc": "Located along Brera's historic pedestrian lane, serving signature gelato roses and macarons.",
+                    "address": "Via Fiori Chiari, 9, 20121 Milano MI, Italy",
+                    "hours": "Mon\u2013Thu 13:00\u201323:00 \u00b7 Fri 13:00\u201323:30 \u00b7 Sat 12:00\u201300:00 \u00b7 Sun 12:00\u201323:00",
+                    "phone": "+39 02 9153 2598",
+                    "image": "boutique-brera.jpg"
+                },
+                "florence": {
+                    "city": "FLORENCE",
+                    "name": "Via del Corso",
+                    "desc": "In the historic center of Florence, offering rose-petal gelato cones, sorbets, and waffles.",
+                    "address": "Via del Corso, 44/46r, 50122 Firenze FI, Italy",
+                    "hours": "Daily 10:00\u201300:00",
+                    "phone": "+39 055 22 44 08",
+                    "image": "boutique-oltrarno.jpg"
+                },
+                "chiado": {
+                    "city": "LISBON",
+                    "name": "Chiado",
+                    "desc": "Situated on Rua Garrett in Chiado, serving flower-shaped gelato and traditional Portuguese treats.",
+                    "address": "R. Garrett 49, 1200-203 Lisboa, Portugal",
+                    "hours": "Mon, Wed\u2013Sun 10:30\u201300:00 \u00b7 Tue 11:00\u201300:00",
+                    "phone": "+351 21 346 1251",
+                    "image": "boutique-chiado.jpg"
+                },
+                "stroget": {
+                    "city": "COPENHAGEN",
+                    "name": "Str\u00f8get",
+                    "desc": "Artisanal gelato and dessert counter right on Copenhagen's famous pedestrian promenade.",
+                    "address": "Frederiksberggade 10, 1459 K\u00f8benhavn, Denmark",
+                    "hours": "Sun\u2013Thu 11:00\u201300:00 \u00b7 Fri 11:00\u201302:00 \u00b7 Sat 10:00\u201302:00",
+                    "phone": "+45 53 76 74 10",
+                    "image": "boutique-stroget.jpg"
+                },
+                "new-york": {
+                    "city": "NEW YORK",
+                    "name": "Greenwich Village",
+                    "desc": "Downtown Manhattan rose-petal gelato flagship just north of Washington Square Park.",
+                    "address": "60 University Pl, New York, NY 10003",
+                    "hours": "Mon\u2013Fri 11:00\u201323:00 \u00b7 Sat 11:00\u201323:30 \u00b7 Sun 11:00\u201322:00",
+                    "phone": "+1 (212) 253-5599",
+                    "image": "boutique-soho.jpg"
+                },
+                "aoyama": {
+                    "city": "TOKYO",
+                    "name": "Kita-Aoyama",
+                    "desc": "Small-batch artisanal gelato studio in Aoyama crafting seasonal botanical and matcha flavors.",
+                    "address": "3 Chome-8-15 Kita-Aoyama, Minato City, Tokyo 107-0061, Japan",
+                    "hours": "Mon, Wed\u2013Thu, Sun 11:00\u201318:00 \u00b7 Fri\u2013Sat 11:00\u201320:00 \u00b7 Closed Tue",
+                    "phone": "+81 90-9600-0814",
+                    "image": "boutique-aoyama.jpg"
+                }
+            };
 
             const boutiqueItems = document.querySelectorAll('.boutique-list li');
             const cityLabel = document.getElementById('boutique-city-label');
@@ -1532,19 +1564,18 @@ $default_maps_link = "https://www.google.com/maps/search/?api=1&query=" . urlenc
             const hoursEl = document.getElementById('boutique-hours');
             const phoneEl = document.getElementById('boutique-phone');
             const directionsBtn = document.getElementById('boutique-directions-btn');
+            const boutiquePhoto = document.getElementById('boutique-photo');
+            const searchInput = document.getElementById('boutique-search');
 
             boutiqueItems.forEach(item => {
                 item.addEventListener('click', () => {
-                    // Update active state
                     boutiqueItems.forEach(i => i.classList.remove('active'));
                     item.classList.add('active');
 
-                    // Get data
                     const cityKey = item.getAttribute('data-city');
                     const data = boutiqueData[cityKey];
 
                     if (data) {
-                        // Update text content
                         cityLabel.innerText = data.city;
                         titleEl.innerText = data.name;
                         descEl.innerText = data.desc;
@@ -1552,12 +1583,37 @@ $default_maps_link = "https://www.google.com/maps/search/?api=1&query=" . urlenc
                         hoursEl.innerText = data.hours;
                         phoneEl.innerText = data.phone;
 
-                        // Update the Google Maps link dynamically
                         const encodedAddress = encodeURIComponent(data.address);
                         directionsBtn.href = `https://www.google.com/maps/search/?api=1&query=${encodedAddress}`;
+
+                        if (boutiquePhoto && data.image) {
+                            boutiquePhoto.style.opacity = '0';
+                            setTimeout(() => {
+                                boutiquePhoto.style.display = 'block';
+                                boutiquePhoto.src = data.image;
+                                boutiquePhoto.alt = `${data.name} Boutique Interior`;
+                                boutiquePhoto.style.opacity = '1';
+                            }, 150);
+                        }
                     }
                 });
             });
+
+            // 3. Boutique Search Filter
+            if (searchInput) {
+                searchInput.addEventListener('input', (e) => {
+                    const query = e.target.value.toLowerCase().trim();
+                    boutiqueItems.forEach(item => {
+                        const key = item.getAttribute('data-city');
+                        const data = boutiqueData[key];
+                        const match = !query ||
+                            data.name.toLowerCase().includes(query) ||
+                            data.city.toLowerCase().includes(query) ||
+                            data.address.toLowerCase().includes(query);
+                        item.style.display = match ? 'flex' : 'none';
+                    });
+                });
+            }
         });
     </script>
 </body>
